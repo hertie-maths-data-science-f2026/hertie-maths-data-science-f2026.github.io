@@ -16,7 +16,7 @@ late_rule: "10% per day, up to 10 days"
 shape_note: "NB: this repo is private - only you and the instructors can read it."
 team_join_url: "https://github.com/hertie-maths-data-science-f2026/join/issues/new/choose"
 team_join_cap: "4"
-team_join_closes: "9th Dec"
+team_join_closes: "11th Dec"
 team_salt: "hertie-maths-data-science-f2026"
 teams:
   - name: "bayes-baes"
@@ -71,8 +71,8 @@ teams:
     repo_url: "https://github.com/hertie-maths-data-science-f2026/assignment-4-tubin4ever"
 due_event:
     kind: due
-    date: 2026-11-29T23:59:00
-    sort_at: 2026-11-29T23:59:00
+    date: 2026-12-01T23:59:00
+    sort_at: 2026-12-01T23:59:00
     title: "Assignment 4"
     subtitle: "Principal Components Analysis and Penalized Regression"
     submit_shape: "assignment-repo-private"
